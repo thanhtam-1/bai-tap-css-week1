@@ -1,0 +1,44 @@
+/* 1. Sua doi thuoc tinh ho phong chu va kich thuoc phong chu cho body */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* 2. Sua doi mau nen cho the header */
+header {
+    background-color: #f8f9fa; 
+}
+
+/* 3. Sua doi mau nen cho the nav */
+nav {
+    background-color: #1a1a1a; 
+}
+
+/* 4. Sua doi mau nen va kich thuoc phong chu cho the main */
+main {
+    background-color: #ffffff; 
+    font-size: 18px;           
+}
+
+/* 5. Sua doi mau nen cho the footer */
+footer {
+    background-color: #e9ecef; 
+}
+
+/* 6. Sua doi hien thi va chieu rong cho the li */
+li {
+    display: inline-block; 
+    width: 150px;          
+}
+
+/* 7. Sua doi can chinh van ban, ho phong chu va mau sac cho the h1 */
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman', serif;
+    color: #0b5ed7; 
+}
+
+/* 8. Sua doi thuoc tinh chieu cao dong cho the p */
+p {
+    line-height: 1.8; 
+}
